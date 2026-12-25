@@ -2,8 +2,8 @@
 
 A clean, lightweight local music player for Android. Organize and play your device's music library offline, with playlists, listening history, and stats stored locally.
 
-- **Website & download:** https://<your-username>.github.io/phase/
-- **Latest release:** [Releases](https://github.com/<your-username>/phase/releases/latest)
+- **Website & download:** https://pfjloss.github.io/phase/
+- **Latest release:** [Releases](https://github.com/pfjloss/phase/releases/latest)
 
 ## Features
 
@@ -22,7 +22,7 @@ A clean, lightweight local music player for Android. Organize and play your devi
 
 ## Installation
 
-1. Download [`Phase-1.0.0.apk`](https://github.com/<your-username>/phase/releases/download/v1.0.0/Phase-1.0.0.apk) (`5.3 MB`) from [Phase 1.0.0](https://github.com/<your-username>/phase/releases/tag/v1.0.0) or via the [website](https://<your-username>.github.io/phase/).
+1. Download [`Phase-1.0.0.apk`](https://github.com/pfjloss/phase/releases/download/v1.0.0/Phase-1.0.0.apk) (`5.3 MB`) from [Phase 1.0.0](https://github.com/pfjloss/phase/releases/tag/v1.0.0) or via the [website](https://pfjloss.github.io/phase/).
 2. Open the APK on your device and allow installation from that source if Android prompts you.
 3. Confirm the installation.
 
