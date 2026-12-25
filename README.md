@@ -1,30 +1,30 @@
 # Phase
 
-Reproductor de música local para Android. Organiza y reproduce la biblioteca del dispositivo sin conexión, con listas, historial y estadísticas guardados en local.
+A local music player for Android. Organize and play your device's music library offline, with playlists, listening history, and stats stored locally.
 
-- **Web y descarga:** https://<tu-usuario>.github.io/phase/
-- **Última versión:** [Releases](https://github.com/<tu-usuario>/phase/releases/latest)
+- **Website & download:** https://<your-username>.github.io/phase/
+- **Latest release:** [Releases](https://github.com/<your-username>/phase/releases/latest)
 
-## Características
+## Features
 
-- **Reproducción local:** MP3, FLAC, AAC/M4A, ALAC, WAV/PCM, Opus y Ogg, con reproducción en segundo plano y controles del sistema.
-- **Biblioteca y listas:** canciones, álbumes y artistas con búsqueda y ordenación; listas Favoritas, Recientes y personales.
-- **Controles:** cola, aleatorio, repetición y temporizador de apagado.
-- **Interfaz y temas:** Sistema, Claro, Oscuro y Oscuro OLED, con fondos ambientales, barras translúcidas y paleta dinámica a partir de la portada.
-- **Audio y metadatos:** indicador de formato y frecuencia de origen, salida PCM en coma flotante de alta resolución cuando el dispositivo la admite, estadísticas mensuales locales y edición reversible de metadatos sin modificar los archivos de audio.
+- **Local playback:** MP3, FLAC, AAC/M4A, ALAC, WAV/PCM, Opus, and Ogg, with background playback and system media controls.
+- **Library & playlists:** songs, albums, and artists with search and sorting; Favorites, Recent, and custom playlists.
+- **Playback controls:** queue, shuffle, repeat, and sleep timer.
+- **Interface & themes:** System, Light, Dark, and OLED Dark themes, with ambient backgrounds, translucent bars, and a dynamic palette from album art.
+- **Audio & metadata:** source format and sample rate indicator, high-res floating-point PCM output when supported by the device, local monthly stats, and reversible metadata editing without modifying audio files.
 
-## Requisitos
+## Requirements
 
-- Android 10 o superior (API 29).
-- Arquitectura `arm64-v8a` o `x86_64`.
-- No requiere conexión ni solicita permiso de acceso a Internet.
+- Android 10 or later (API 29).
+- `arm64-v8a` or `x86_64` architecture.
+- No internet connection required and no internet permission requested.
 
-## Instalación
+## Installation
 
-1. Descarga `Phase-1.0.0.apk` desde la [web](https://<tu-usuario>.github.io/phase/) o desde la sección [Releases](https://github.com/<tu-usuario>/phase/releases/latest).
-2. Abre el archivo en el dispositivo y permite la instalación desde esa fuente si Android lo solicita.
-3. Confirma la instalación.
+1. Download `Phase-1.0.0.apk` from the [website](https://<your-username>.github.io/phase/) or from [Releases](https://github.com/<your-username>/phase/releases/latest).
+2. Open the file on your device and allow installation from that source if Android prompts you.
+3. Confirm the installation.
 
-## Soporte
+## Support
 
-Para reportar fallos o proponer mejoras, abre un *Issue* en este repositorio.
+To report bugs or suggest features, open an issue in this repository.
