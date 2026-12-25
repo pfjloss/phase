@@ -29,6 +29,34 @@ A clean, lightweight local music player for Android. Organize and play your devi
 **Verify download (optional):**
 - **SHA-256:** `985573b21a4698a75867f177b28d04edc111e24fd36cab57086ef9a78d2825c2`
 
+## Build from source
+
+Requirements (from `build.gradle`):
+- **JDK:** 17
+- **Android SDK:** `compileSdk 37` (minor API level 1), `minSdk 29`, `targetSdk 35`
+- **Build stack:** Gradle wrapper (`./gradlew`), Android Gradle Plugin `9.3.1`, Kotlin `2.4.21`, KSP `2.3.16`
+
+Build a debug APK:
+
+```bash
+./gradlew assembleDebug
+```
+
+Prebuilt native libraries (`src/main/jniLibs/{arm64-v8a,x86_64}/libqueue.so`) are included. To rebuild them from `queue.rs`, install Rust with `rustup`, add the `aarch64-linux-android` and `x86_64-linux-android` targets, and run:
+
+```bash
+bash native.sh
+```
+
+Note: release signing keys are not included in this repository. A locally signed build cannot update an APK signed with a different key.
+
+## License
+
+Phase is licensed under the **GNU General Public License v3.0 (GPLv3)**. See [LICENSE](LICENSE) for details.
+
+### Third-party notices
+- **Inter** font (`src/main/res/font/inter.ttf`) — Copyright 2020 The Inter Project Authors, licensed under the **SIL Open Font License 1.1** (`src/main/assets/Inter-OFL.txt`).
+
 ## Support
 
 To report bugs or suggest features, open an issue in this repository.

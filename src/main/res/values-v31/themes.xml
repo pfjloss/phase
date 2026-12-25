@@ -1,0 +1,35 @@
+<resources>
+    <style name="PhaseStill" parent="PhaseBase">
+        <item name="android:windowBackground">@color/launch_background</item>
+        <item name="android:windowSplashScreenBackground">@color/launch_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/launch_blank</item>
+    </style>
+    <style name="PhaseLaunch" parent="PhaseStill" />
+    <style name="PhaseLaunchLight" parent="PhaseStill">
+        <item name="android:colorBackground">@color/launch_light</item>
+        <item name="android:windowBackground">@color/launch_light</item>
+        <item name="android:statusBarColor">@color/launch_light</item>
+        <item name="android:navigationBarColor">@color/launch_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowSplashScreenBackground">@color/launch_light</item>
+    </style>
+    <style name="PhaseLaunchDark" parent="PhaseStill">
+        <item name="android:colorBackground">@color/launch_dark</item>
+        <item name="android:windowBackground">@color/launch_dark</item>
+        <item name="android:statusBarColor">@color/launch_dark</item>
+        <item name="android:navigationBarColor">@color/launch_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowSplashScreenBackground">@color/launch_dark</item>
+    </style>
+    <style name="PhaseLaunchOled" parent="PhaseStill">
+        <item name="android:colorBackground">@color/launch_oled</item>
+        <item name="android:windowBackground">@color/launch_oled</item>
+        <item name="android:statusBarColor">@color/launch_oled</item>
+        <item name="android:navigationBarColor">@color/launch_oled</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowSplashScreenBackground">@color/launch_oled</item>
+    </style>
+</resources>

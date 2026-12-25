@@ -1,0 +1,63 @@
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:drawable="@drawable/pulse">
+    <target android:name="bar0">
+        <aapt:attr name="android:animation">
+            <set android:ordering="sequentially">
+                <objectAnimator android:propertyName="trimPathEnd" android:valueFrom="1"
+                    android:valueTo="0.46" android:valueType="floatType" android:startOffset="0"
+                    android:duration="72" android:interpolator="@android:interpolator/fast_out_slow_in" />
+                <objectAnimator android:propertyName="trimPathEnd" android:valueFrom="0.46"
+                    android:valueTo="1" android:valueType="floatType" android:duration="144"
+                    android:interpolator="@android:interpolator/linear_out_slow_in" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="bar1">
+        <aapt:attr name="android:animation">
+            <set android:ordering="sequentially">
+                <objectAnimator android:propertyName="trimPathEnd" android:valueFrom="1"
+                    android:valueTo="0.46" android:valueType="floatType" android:startOffset="12"
+                    android:duration="72" android:interpolator="@android:interpolator/fast_out_slow_in" />
+                <objectAnimator android:propertyName="trimPathEnd" android:valueFrom="0.46"
+                    android:valueTo="1" android:valueType="floatType" android:duration="144"
+                    android:interpolator="@android:interpolator/linear_out_slow_in" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="bar2">
+        <aapt:attr name="android:animation">
+            <set android:ordering="sequentially">
+                <objectAnimator android:propertyName="trimPathEnd" android:valueFrom="1"
+                    android:valueTo="0.46" android:valueType="floatType" android:startOffset="24"
+                    android:duration="72" android:interpolator="@android:interpolator/fast_out_slow_in" />
+                <objectAnimator android:propertyName="trimPathEnd" android:valueFrom="0.46"
+                    android:valueTo="1" android:valueType="floatType" android:duration="144"
+                    android:interpolator="@android:interpolator/linear_out_slow_in" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="bar3">
+        <aapt:attr name="android:animation">
+            <set android:ordering="sequentially">
+                <objectAnimator android:propertyName="trimPathEnd" android:valueFrom="1"
+                    android:valueTo="0.46" android:valueType="floatType" android:startOffset="36"
+                    android:duration="72" android:interpolator="@android:interpolator/fast_out_slow_in" />
+                <objectAnimator android:propertyName="trimPathEnd" android:valueFrom="0.46"
+                    android:valueTo="1" android:valueType="floatType" android:duration="144"
+                    android:interpolator="@android:interpolator/linear_out_slow_in" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="bar4">
+        <aapt:attr name="android:animation">
+            <set android:ordering="sequentially">
+                <objectAnimator android:propertyName="trimPathEnd" android:valueFrom="1"
+                    android:valueTo="0.46" android:valueType="floatType" android:startOffset="48"
+                    android:duration="72" android:interpolator="@android:interpolator/fast_out_slow_in" />
+                <objectAnimator android:propertyName="trimPathEnd" android:valueFrom="0.46"
+                    android:valueTo="1" android:valueType="floatType" android:duration="144"
+                    android:interpolator="@android:interpolator/linear_out_slow_in" />
+            </set>
+        </aapt:attr>
+    </target>
+</animated-vector>

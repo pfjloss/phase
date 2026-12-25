@@ -1,0 +1,40 @@
+<resources>
+    <color name="launch_background">#FFFFFF</color>
+    <color name="launch_light">#FFFFFF</color>
+    <color name="launch_dark">#19191B</color>
+    <color name="launch_oled">#000000</color>
+    <style name="PhaseBase" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorBackground">@color/launch_background</item>
+        <item name="android:statusBarColor">@color/launch_background</item>
+        <item name="android:navigationBarColor">@color/launch_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="PhaseLaunch" parent="PhaseBase">
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+    <style name="PhaseLaunchLight" parent="PhaseBase">
+        <item name="android:colorBackground">@color/launch_light</item>
+        <item name="android:windowBackground">@color/launch_light</item>
+        <item name="android:statusBarColor">@color/launch_light</item>
+        <item name="android:navigationBarColor">@color/launch_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="PhaseLaunchDark" parent="PhaseBase">
+        <item name="android:colorBackground">@color/launch_dark</item>
+        <item name="android:windowBackground">@color/launch_dark</item>
+        <item name="android:statusBarColor">@color/launch_dark</item>
+        <item name="android:navigationBarColor">@color/launch_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <style name="PhaseLaunchOled" parent="PhaseBase">
+        <item name="android:colorBackground">@color/launch_oled</item>
+        <item name="android:windowBackground">@color/launch_oled</item>
+        <item name="android:statusBarColor">@color/launch_oled</item>
+        <item name="android:navigationBarColor">@color/launch_oled</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

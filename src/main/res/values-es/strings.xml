@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Internal sentinel display values -->
+    <string name="unknown_artist">Artista desconocido</string>
+    <string name="unknown_album">Álbum desconocido</string>
+    <string name="untitled">Sin título</string>
+    <string name="shelf_favorites">Favoritas</string>
+
+    <!-- Motion.kt -->
+    <string name="song_actions">Acciones de canción</string>
+    <string name="play">Reproducir</string>
+    <string name="pause">Pausar</string>
+
+    <!-- Playback.kt -->
+    <string name="quality_flac_lossless">FLAC · Sin pérdida</string>
+    <string name="quality_pcm_lossless">PCM · Sin pérdida</string>
+    <string name="quality_with_rate">%1$s · %2$d Hz</string>
+
+    <!-- Library.kt -->
+    <string name="album_order_recent">Recientes</string>
+    <string name="album_order_title">Título</string>
+    <string name="album_order_artist">Artista</string>
+    <string name="album_order_year">Año</string>
+
+    <!-- StatsScreen.kt -->
+    <string name="stats_title">Estadísticas</string>
+    <string name="stats_top_songs">Canciones más escuchadas</string>
+    <string name="stats_top_artists">Artistas más escuchados</string>
+    <string name="stats_filter_month">Este mes</string>
+    <string name="stats_filter_all">Todo</string>
+    <string name="stats_minutes_heard">Minutos escuchados</string>
+    <string name="stats_empty_all">Aún no hay escuchas registradas</string>
+    <string name="stats_empty_month">Aún no hay escuchas este mes</string>
+    <string name="stats_empty_hint">Reproduce algo y vuelve para ver tus estadísticas.</string>
+    <plurals name="stats_plays">
+        <item quantity="one">%1$d reproducción</item>
+        <item quantity="other">%1$d reproducciones</item>
+    </plurals>
+
+    <!-- Queue.kt -->
+    <string name="queue_title">Cola de reproducción</string>
+    <string name="queue_remove">Quitar de la cola</string>
+    <string name="play_next">Reproducir a continuación</string>
+    <string name="add_to_queue">Añadir a la cola</string>
+    <string name="add_to_list">Añadir a lista</string>
+    <string name="info_metadata">Información y metadatos</string>
+    <string name="timer_title">Temporizador</string>
+    <string name="go_to_album">Ir al álbum</string>
+    <string name="go_to_artist">Ir al artista</string>
+    <string name="remove_from_list">Quitar de la lista</string>
+    <string name="timer_end_of_song">Fin de canción</string>
+    <string name="timer_off">Desactivado</string>
+    <string name="timer_at_track_end">Al terminar esta canción</string>
+    <string name="timer_pause_countdown">Pausa en %1$02d:%2$02d</string>
+    <string name="timer_minutes">%1$d min</string>
+
+    <!-- Personalization.kt -->
+    <string name="personalization_playback">Reproducción</string>
+    <string name="personalization_appearance">Apariencia</string>
+    <string name="personalization_theme">Tema</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="theme_oled">Oscuro OLED</string>
+    <string name="personalization_accent_color">Color de acento</string>
+    <string name="accent_monochrome">Monocromo</string>
+    <string name="accent_blue">Azul</string>
+    <string name="accent_green">Verde</string>
+    <string name="accent_orange">Naranja</string>
+    <string name="accent_violet">Violeta</string>
+    <string name="personalization_language">Idioma</string>
+    <string name="language_system">Sistema</string>
+    <string name="language_english">English</string>
+    <string name="language_spanish">Español</string>
+    <string name="personalization_motion">Movimiento y respuesta</string>
+    <string name="personalization_haptic_title">Vibración háptica</string>
+    <string name="personalization_haptic_subtitle">Respuesta al pulsar controles</string>
+    <string name="personalization_animations">Animaciones</string>
+    <string name="animations_full">Completas</string>
+    <string name="animations_reduced">Reducidas</string>
+    <string name="animations_disabled">Desactivadas</string>
+    <string name="personalization_launch_animation">Animación de inicio</string>
+    <string name="personalization_launch_animation_subtitle">Transición al abrir la aplicación</string>
+
+    <!-- Metadata.kt -->
+    <string name="album">Álbum</string>
+    <string name="metadata_album_artist">Artista del álbum</string>
+    <string name="metadata_track">Pista</string>
+    <string name="metadata_disc">Disco</string>
+    <string name="metadata_genre">Género</string>
+    <string name="metadata_codec">Códec</string>
+    <string name="metadata_mime">MIME</string>
+    <string name="metadata_frequency">Frecuencia</string>
+    <string name="metadata_bitrate">Bitrate</string>
+    <string name="metadata_channels">Canales</string>
+    <string name="metadata_duration">Duración</string>
+    <string name="metadata_size">Tamaño</string>
+    <string name="metadata_date_added">Fecha de adición</string>
+    <string name="metadata_file">Archivo</string>
+    <string name="metadata_relative_folder">Carpeta relativa</string>
+    <string name="metadata_artwork">Portada</string>
+    <string name="metadata_audio">Audio</string>
+    <string name="edit_metadata">Editar metadatos</string>
+    <string name="metadata_discard_title">¿Descartar los cambios?</string>
+    <string name="metadata_discard_confirm">Descartar</string>
+    <string name="metadata_keep_editing">Seguir editando</string>
+    <string name="metadata_read_error">No se pudo leer el archivo.</string>
+    <string name="metadata_save_error">No se pudieron guardar los cambios.</string>
+    <string name="copied">Copiado</string>
+    <string name="metadata_edit_hint">Los cambios solo se guardan en Phase. Deja un campo vacío para recuperar el original.</string>
+    <string name="metadata_restore_original">Restaurar originales</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save">Guardar</string>
+    <string name="copy">Copiar</string>
+    <string name="metadata_path">Ruta</string>
+    <string name="share">Compartir</string>
+    <string name="share_file">Compartir archivo</string>
+    <string name="metadata_share_error">No se pudo compartir el archivo.</string>
+
+    <!-- LibraryScreens.kt -->
+    <string name="page_library">Biblioteca</string>
+    <string name="page_artists">Artistas</string>
+    <string name="page_recent_albums">Álbumes recientes</string>
+    <string name="page_albums">Álbumes</string>
+    <string name="page_songs">Canciones</string>
+    <string name="page_lists">Listas</string>
+    <string name="settings">Ajustes</string>
+    <string name="library_allow_music_access">Permitir acceso a la música</string>
+    <string name="library_retry_scan">Reintentar lectura</string>
+    <string name="library_loading">Leyendo biblioteca…</string>
+    <string name="library_no_artists">Sin artistas</string>
+    <string name="library_no_albums">Sin álbumes</string>
+    <string name="library_unavailable">Contenido no disponible</string>
+    <string name="library_added_recently">Añadido recientemente</string>
+    <string name="shuffle">Aleatorio</string>
+    <string name="disc_number">Disco %1$d</string>
+    <plurals name="library_album_count">
+        <item quantity="one">%1$d álbum</item>
+        <item quantity="other">%1$d álbumes</item>
+    </plurals>
+    <plurals name="library_song_count">
+        <item quantity="one">%1$d canción</item>
+        <item quantity="other">%1$d canciones</item>
+    </plurals>
+
+    <!-- Main.kt -->
+    <string name="clear_search">Borrar</string>
+    <string name="song_order_title">Título A–Z</string>
+    <string name="song_order_recent">Reciente</string>
+    <string name="add_songs">Añadir canciones</string>
+    <string name="search_song_or_artist">Buscar canción o artista</string>
+    <string name="audio_permission">Permiso de audio</string>
+    <string name="library_read_error">Error de lectura</string>
+    <string name="refresh_library">Actualizar biblioteca</string>
+    <string name="new_list">Nueva lista</string>
+    <string name="delete_list">Eliminar lista</string>
+    <string name="heard_recently">Escuchado recientemente</string>
+    <string name="empty_recent">Aquí aparecerán tus últimas escuchas</string>
+    <string name="empty_permission">Permite el acceso a tu música</string>
+    <string name="empty_list">Añade canciones a la lista</string>
+    <string name="no_results">Sin resultados</string>
+    <string name="empty_library">Añade música al móvil y pulsa actualizar</string>
+    <string name="grant_access">Dar acceso</string>
+    <string name="edit_songs">Editar canciones</string>
+    <string name="delete_list_title">¿Eliminar lista?</string>
+    <string name="name">Nombre</string>
+    <string name="already_added">Ya añadida</string>
+    <string name="search_title_or_artist">Buscar por título o artista</string>
+    <string name="no_songs_selected">Sin canciones seleccionadas</string>
+    <plurals name="selected_songs">
+        <item quantity="one">%1$d seleccionada</item>
+        <item quantity="other">%1$d seleccionadas</item>
+    </plurals>
+    <string name="clear_selection">Limpiar selección</string>
+    <string name="delete_list_message">Se eliminará «%1$s». Las canciones seguirán en el teléfono.</string>
+    <string name="close">Cerrar</string>
+    <string name="create">Crear</string>
+    <string name="delete">Eliminar</string>
+    <string name="now_playing">Reproduciendo</string>
+    <string name="paused">En pausa</string>
+    <string name="playback_failed">No se pudo reproducir el archivo</string>
+    <string name="remove_from_favorites">Quitar de Favoritas</string>
+    <string name="add_to_favorites">Añadir a Favoritas</string>
+    <string name="previous_track">Anterior</string>
+    <string name="next_track">Siguiente</string>
+    <string name="repeat_one">Repetir una</string>
+    <string name="repeat">Repetir</string>
+    <string name="queue_label">Cola</string>
+    <string name="add">Añadir</string>
+    <string name="page_home">Inicio</string>
+    <string name="page_history">Historial</string>
+
+    <!-- Dock.kt -->
+    <string name="back">Volver</string>
+
+    <!-- ViewsEasterEgg.kt -->
+    <string name="views_egg_title">Views</string>
+    <string name="views_egg_message">Buen gusto. Este es mi álbum favorito.</string>
+    <string name="views_egg_badge">Favorito del creador</string>
+    <string name="views_egg_dismiss">Seguir escuchando</string>
+</resources>

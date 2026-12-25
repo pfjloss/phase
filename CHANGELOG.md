@@ -1,0 +1,4 @@
+## 1.0.0 — 2026-12-24
+
+- Suaviza el arrastre vertical de Now Playing: el gesto se resuelve en una sola capa antes del scroll interno, respeta la posición de la lista y conserva la inercia; el fundido del borde y el estado cubierto dejan de invalidar o recomponer durante el arrastre. El gesto queda fuera de la capa traducida para que la hoja siga al dedo 1:1 sin realimentar su propio desplazamiento; arranca sin salto tras el slop, al soltar conserva la velocidad del gesto con un muelle crítico y permanece montada hasta salir por completo, con el fundido apagándose en el borde inferior. El corazón de Now Playing añade o quita la canción actual de la lista Favoritas.
+- Estrena Phase como versión 1.0.0 limpia con paquete `music.phase`, nombre visible Phase, recursos y estilos propios, base de datos `phase.db` y símbolos JNI `Java_music_phase_Player_*`.

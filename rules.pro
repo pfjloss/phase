@@ -1,0 +1,1 @@
+-keep class music.phase.Player { *; }
